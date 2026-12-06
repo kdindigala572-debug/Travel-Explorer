@@ -1,0 +1,108 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wanderly - Explore the World</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <a href="#" class="logo">wanderly<span>.</span></a>
+    <div class="nav-links">
+        <a href="#home">Home</a>
+        <a href="#explore">Explore</a>
+        <a href="#favorites">Favorites <span id="favCount">0</span></a>
+    </div>
+    <a href="#explore" class="nav-btn">Discover Places ↗</a>
+</nav>
+
+<header class="hero" id="home">
+    <div class="hero-content">
+        <p class="eyebrow">YOUR NEXT ADVENTURE STARTS HERE</p>
+        <h1>Explore the world.<br><span>Find your escape.</span></h1>
+        <p class="hero-description">
+            Discover amazing destinations, beautiful landscapes
+            and unforgettable experiences around the world.
+        </p>
+        <a href="#explore" class="primary-btn">Explore Destinations →</a>
+    </div>
+    <div class="hero-note">
+        <span>✦</span> Make memories, not just plans.
+    </div>
+</header>
+
+<main>
+    <section class="explore-section" id="explore">
+        <div class="section-heading">
+            <div>
+                <p class="eyebrow">FIND YOUR NEXT JOURNEY</p>
+                <h2>Explore destinations</h2>
+                <p class="section-subtitle">Places that deserve a place on your bucket list.</p>
+            </div>
+            <div class="search-box">
+                <span>⌕</span>
+                <input type="text" id="searchInput"
+                    placeholder="Search destinations...">
+            </div>
+        </div>
+
+        <div class="filters" id="filters">
+            <button class="filter active" data-category="All">All Places</button>
+            <button class="filter" data-category="Beach">🏖 Beaches</button>
+            <button class="filter" data-category="Mountain">🏔 Mountains</button>
+            <button class="filter" data-category="City">🏙 Cities</button>
+            <button class="filter" data-category="Nature">🌿 Nature</button>
+        </div>
+
+        <div class="destination-grid" id="destinationGrid"></div>
+
+        <div class="no-results" id="noResults" hidden>
+            <h3>No destinations found!</h3>
+            <p>Try another search or category.</p>
+        </div>
+    </section>
+
+    <section class="banner">
+        <div>
+            <p class="eyebrow">TRAVEL MORE. WORRY LESS.</p>
+            <h2>The world is waiting for you.</h2>
+            <p>Save your favourite places and start planning your next adventure.</p>
+        </div>
+        <a href="#favorites" class="banner-btn">View Favorites →</a>
+    </section>
+
+    <section class="favorites-section" id="favorites">
+        <p class="eyebrow">YOUR PERSONAL COLLECTION</p>
+        <h2>Favourite destinations ❤️</h2>
+        <p class="section-subtitle">The places you don't want to forget.</p>
+        <div class="destination-grid" id="favoriteGrid"></div>
+        <p class="empty-favorites" id="emptyFavorites">
+            You haven't saved any destinations yet. Tap ♡ on a destination to save it!
+        </p>
+    </section>
+</main>
+
+<div class="modal" id="destinationModal">
+    <div class="modal-content">
+        <button class="close-modal" id="closeModal">×</button>
+        <img id="modalImage" src="" alt="Destination">
+        <div class="modal-info">
+            <p class="eyebrow" id="modalCategory"></p>
+            <h2 id="modalTitle"></h2>
+            <p id="modalDescription"></p>
+            <button class="primary-btn" id="modalFavorite">♡ Add to Favorites</button>
+        </div>
+    </div>
+</div>
+
+<footer>
+    <a href="#" class="logo">wanderly<span>.</span></a>
+    <p>Discover places. Create memories. © 2026 Wanderly.</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
